@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero{ 
+    background-color:rgb(71, 71, 253);
+    display: flex;
+    padding: 10%;
+    gap: 1em;
+    color: aliceblue;
+}
+.hero .h1{
+    font-size: x-large;
+    margin-top: 10%;
+
+}
+.img1{
+    width: 150%;
+    height: 100%;
+}
+.img2{
+    padding: 2% 15%;
+    width: 1000%;
+    z-index: 0;
+
+}
+.bg{
+    z-index: 10%;
+    width: 40%;
+    height: 10%;
+    margin-top: 0;
+    
+}
+
